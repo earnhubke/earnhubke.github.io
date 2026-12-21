@@ -6,33 +6,34 @@
 <title>EARNHUB</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,"Noto Serif",serif;background:linear-gradient(160deg,#d6efff 0%,#d9f8e3 100%);color:#2f3b45;line-height:1.6}
+body{font-family:Georgia,"Noto Serif",serif;background:linear-gradient(160deg,#d6efff,#d9f8e3);color:#2f3b45;line-height:1.6}
 a{text-decoration:none;color:inherit}
 h1,h2{color:#10232e;line-height:1.2}
-header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 6%;background:#eaf8ff;box-shadow:0 2px 14px #10232e14}
+header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 6%;background:#eaf8ff}
 .logo{font-size:25px;font-weight:700;color:#00647a}
-nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:15px}
+nav{display:flex;gap:22px;font-weight:700;font-size:15px}
 .menu-toggle{display:none;border:0;background:none;font-size:26px;color:#10232e}
 section{padding:56px 6%}
-.hero{padding-top:70px;padding-bottom:70px}
 .hero h1{font-size:clamp(46px,12vw,78px);max-width:9em;margin:14px 0 20px}
 .hero p{max-width:30em;font-size:18px;margin-bottom:26px}
 .btn{display:inline-block;padding:16px 34px;border:0;border-radius:14px;background:#00647a;color:#fff;font:700 16px Georgia,serif}
-.hero .btn{background:#fff;color:#00647a;box-shadow:0 10px 28px #10232e24}
 .hero small{display:block;margin-top:14px}
 h2{font-size:30px;text-align:center;margin-bottom:10px}
 .intro{text-align:center;max-width:32em;margin:0 auto 30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.card{padding:22px;border-radius:18px;color:#fff;font-size:18px;font-weight:700;background:#00647a}
-.card:nth-child(3n+2){background:#1c7a4a}
-.card:nth-child(3n){background:#1d5f9e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:block;padding:30px;border-radius:20px;border:1px solid #ffffff22;color:#d5d9e6;background:radial-gradient(circle at 90% 0,#5a352f,transparent 65%),#161b22}
+.card:nth-child(even){background:linear-gradient(145deg,#151a2e,#564aa3 55%,#0b8f91);color:#eef0ff}
+.card i{font-style:normal;font-size:26px}
+.card b{display:block;font-size:26px;font-weight:400;color:#fff;margin:12px 0 6px}
+.card span{display:block;font:14px/1.6 Arial,sans-serif}
+.card em{display:block;font:normal 14px Arial,sans-serif;color:#ff7b72;margin-top:18px}
+.card:nth-child(even) em{color:#7ee7f2}
 .center{text-align:center}
 .center p{max-width:32em;margin:0 auto 24px}
-.alt{background:#ffffff80}
 footer{background:#10333d;color:#dcefee;text-align:center;padding:36px 6%;font-size:13px}
 @media(max-width:700px){
 .menu-toggle{display:block}
-nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0}
+nav{display:none;width:100%;flex-direction:column;gap:0}
 nav.active{display:flex}
 nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
 .btn{width:100%;text-align:center}
@@ -43,9 +44,7 @@ nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
 <header>
   <a class="logo" href="#">EARNHUB</a>
   <button class="menu-toggle" aria-label="Open menu">☰</button>
-  <nav>
-    <a href="#">Home</a><a href="#">Earn</a><a href="#">Play &amp; Trade</a><a href="#">Invite</a><a href="#">Rewards</a><a href="#">Register</a>
-  </nav>
+  <nav><a href="#">Home</a><a href="#">Earn</a><a href="#">Play &amp; Trade</a><a href="#">Invite</a><a href="#">Rewards</a><a href="#">Register</a></nav>
 </header>
 
 <main>
@@ -61,19 +60,19 @@ nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
   <h2>Explore activities</h2>
   <p class="intro">Availability, requirements and any fees are set by EarnPay. Some activities are locked.</p>
   <div class="grid">
-    <a class="card" href="#">💬 Chat &amp; Earn</a>
-    <a class="card" href="#">🗣️ Teach Swahili 🔒</a>
-    <a class="card" href="#">🤖 AI Training 🔒</a>
-    <a class="card" href="#">📍 Map Reviews</a>
-    <a class="card" href="#">📱 App Testing</a>
-    <a class="card" href="#">🖥️ Website Testing</a>
-    <a class="card" href="#">🏨 Hotels Evaluation</a>
-    <a class="card" href="#">⭐ Apps Rating</a>
-    <a class="card" href="#">🚶 Walk &amp; Earn 🔒</a>
-    <a class="card" href="#">📋 Paid Surveys</a>
-    <a class="card" href="#">🛍️ Digital Products</a>
-    <a class="card" href="#">👑 Premium Products</a>
-    <a class="card" href="#">💰 Loans (terms apply)</a>
+    <a class="card" href="#"><i>💬</i><b>Chat &amp; Earn</b><span>Take part in chat activities.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🗣️</i><b>Teach Swahili</b><span>Share your Swahili language skills.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🤖</i><b>AI Training</b><span>Explore tasks that help train AI.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>📍</i><b>Map Reviews</b><span>Explore map review activities.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>📱</i><b>App Testing</b><span>Try apps and give feedback.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🖥️</i><b>Website Testing</b><span>Visit websites and give feedback.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🏨</i><b>Hotels Evaluation</b><span>Explore hotel evaluation tasks.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>⭐</i><b>Apps Rating</b><span>Explore app rating activities.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🚶</i><b>Walk &amp; Earn</b><span>Explore walking activities.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>📋</i><b>Paid Surveys</b><span>Share your views in surveys.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>🛍️</i><b>Digital Products</b><span>Browse digital products.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>👑</i><b>Premium Products</b><span>Browse premium options.</span><em>Open on EarnPay →</em></a>
+    <a class="card" href="#"><i>💰</i><b>Loans</b><span>Terms and eligibility apply.</span><em>Open on EarnPay →</em></a>
   </div>
 </section>
 
@@ -83,7 +82,7 @@ nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
   <a class="btn" href="#">See options</a>
 </section>
 
-<section class="center alt">
+<section class="center">
   <h2>Invite friends</h2>
   <p>Share EARNHUB with friends who may enjoy it.</p>
   <button class="btn" id="share">Share this page</button>
@@ -92,11 +91,6 @@ nav a{padding:12px 0;border-bottom:1px solid #cfe6ee}
 <section class="center">
   <h2>Rewards</h2>
   <p>Rewards depend on the partner platform’s rules and are not guaranteed.</p>
-</section>
-
-<section class="center alt">
-  <h2>Ready to start?</h2>
-  <p>Create your account on our partner platform.</p>
   <a class="btn" href="#">Register now</a>
 </section>
 </main>
