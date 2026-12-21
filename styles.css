@@ -1,4 +1,335 @@
 
+/* =================================
+   LINKORA DESIGN UPGRADE
+================================= */
+
+body {
+  background: #f3f7ff;
+  overflow-x: hidden;
+}
+
+header {
+  box-shadow: 0 4px 20px rgba(20, 60, 120, .06);
+}
+
+/* HERO SECTION */
+.hero {
+  background:
+    radial-gradient(circle at 85% 20%, #b8f1ff 0, transparent 32%),
+    linear-gradient(120deg, #e7f0ff, #f5faff, #e4fbff);
+  padding-top: 95px;
+  padding-bottom: 95px;
+}
+
+.hero h1 {
+  letter-spacing: -2px;
+}
+
+.glass {
+  background: linear-gradient(145deg, #ffffff, #dff5ff);
+  border: 1px solid #ffffff;
+  box-shadow: 0 25px 60px rgba(28, 84, 140, .16);
+}
+
+/* QUICK NAVIGATION */
+.quick {
+  background: #ffffff;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+
+.quick a {
+  background: linear-gradient(135deg, #eef5ff, #f0fcff);
+  border: 1px solid #dceaff;
+  transition: .25s;
+}
+
+.quick a:hover {
+  background: #dceeff;
+  transform: translateY(-3px);
+}
+
+/* EARN SECTION */
+.earn {
+  background: linear-gradient(180deg, #edf5ff, #f8fbff);
+}
+
+.heading h2 {
+  line-height: 1.3;
+  color: #142e52;
+}
+
+/* ACTIVITY CARDS */
+.grid {
+  align-items: stretch;
+  gap: 20px;
+}
+
+.feature-card {
+  min-width: 0;
+  min-height: 225px;
+  height: 100%;
+  padding: 22px;
+  border: 1px solid rgba(255,255,255,.9);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(30, 70, 120, .07);
+  overflow-wrap: anywhere;
+  word-break: normal;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(30, 70, 120, .14);
+}
+
+.feature-card h3 {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0 0 10px;
+  overflow-wrap: break-word;
+}
+
+.feature-card p {
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+  color: #425875;
+  overflow-wrap: break-word;
+}
+
+.feature-card small {
+  line-height: 1.5;
+  white-space: normal;
+}
+
+.feature-icon {
+  width: 48px;
+  height: 48px;
+  font-size: 23px;
+  border-radius: 15px;
+  margin-bottom: 22px;
+  flex-shrink: 0;
+}
+
+/* DIFFERENT CARD COLOURS */
+
+.feature-card:nth-child(1) {
+  background: linear-gradient(145deg, #dff4ff, #ffffff);
+}
+.feature-card:nth-child(1) .feature-icon {
+  background: #bdeaff;
+  color: #0878be;
+}
+
+.feature-card:nth-child(2) {
+  background: linear-gradient(145deg, #f0e9ff, #ffffff);
+}
+.feature-card:nth-child(2) .feature-icon {
+  background: #dfd0ff;
+  color: #7042c6;
+}
+
+.feature-card:nth-child(3) {
+  background: linear-gradient(145deg, #e2f9ef, #ffffff);
+}
+.feature-card:nth-child(3) .feature-icon {
+  background: #baf0d6;
+  color: #13865c;
+}
+
+.feature-card:nth-child(4) {
+  background: linear-gradient(145deg, #fff0d9, #ffffff);
+}
+.feature-card:nth-child(4) .feature-icon {
+  background: #ffe0aa;
+  color: #bb7511;
+}
+
+.feature-card:nth-child(5) {
+  background: linear-gradient(145deg, #ffe7ef, #ffffff);
+}
+.feature-card:nth-child(5) .feature-icon {
+  background: #ffcddd;
+  color: #ce4775;
+}
+
+.feature-card:nth-child(6) {
+  background: linear-gradient(145deg, #e1f4ff, #ffffff);
+}
+.feature-card:nth-child(6) .feature-icon {
+  background: #c1e9ff;
+  color: #1769c2;
+}
+
+.feature-card:nth-child(7) {
+  background: linear-gradient(145deg, #e9eaff, #ffffff);
+}
+.feature-card:nth-child(7) .feature-icon {
+  background: #d3d5ff;
+  color: #5556c8;
+}
+
+.feature-card:nth-child(8) {
+  background: linear-gradient(145deg, #fff4d9, #ffffff);
+}
+.feature-card:nth-child(8) .feature-icon {
+  background: #ffe7a6;
+  color: #a87500;
+}
+
+.feature-card:nth-child(9) {
+  background: linear-gradient(145deg, #e2f8f5, #ffffff);
+}
+.feature-card:nth-child(9) .feature-icon {
+  background: #b8eee4;
+  color: #168a7b;
+}
+
+.feature-card:nth-child(10) {
+  background: linear-gradient(145deg, #f1eaff, #ffffff);
+}
+.feature-card:nth-child(10) .feature-icon {
+  background: #dfd0ff;
+  color: #7747c6;
+}
+
+.feature-card:nth-child(11) {
+  background: linear-gradient(145deg, #e3f3ff, #ffffff);
+}
+.feature-card:nth-child(11) .feature-icon {
+  background: #c5e6ff;
+  color: #176bb6;
+}
+
+.feature-card:nth-child(12) {
+  background: linear-gradient(145deg, #ffebdf, #ffffff);
+}
+.feature-card:nth-child(12) .feature-icon {
+  background: #ffd2b8;
+  color: #bd6231;
+}
+
+/* LOCKED CARDS */
+.feature-card.locked {
+  opacity: .85;
+  border: 1px dashed #b8a8db;
+  filter: saturate(.75);
+}
+
+.feature-card.locked .tag {
+  background: #eee7ff;
+  color: #7048aa;
+}
+
+/* OTHER SECTIONS */
+.extras {
+  background: #ffffff;
+  gap: 22px;
+}
+
+.extras article {
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(30, 70, 120, .07);
+}
+
+.extras article:nth-child(1) {
+  background: linear-gradient(145deg, #dfeaff, #f2f6ff);
+}
+
+.extras article:nth-child(2) {
+  background: linear-gradient(145deg, #d9f9ee, #f2fffa);
+}
+
+.extras article:nth-child(3) {
+  background: linear-gradient(145deg, #fff0d5, #fffaf0);
+}
+
+.extras h2 {
+  line-height: 1.4;
+}
+
+/* CALL TO ACTION */
+.cta {
+  background:
+    radial-gradient(circle at 15% 20%, #298edc, transparent 40%),
+    linear-gradient(120deg, #123c91, #087bb9, #087f99);
+  padding: 80px 20px;
+}
+
+/* FOOTER */
+footer {
+  background: #10243e;
+  padding-top: 45px;
+  padding-bottom: 30px;
+}
+
+/* MOBILE IMPROVEMENTS */
+@media (max-width: 680px) {
+
+  .hero {
+    padding: 65px 22px 45px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .feature-card {
+    min-height: 235px;
+    padding: 15px;
+    border-radius: 17px;
+  }
+
+  .feature-card h3 {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  .feature-card p {
+    font-size: 11px;
+    line-height: 1.65;
+  }
+
+  .feature-icon {
+    margin-bottom: 19px;
+  }
+
+  .tag {
+    max-width: 75px;
+    font-size: 8px;
+    padding: 5px 6px;
+  }
+
+  .extras {
+    padding: 45px 18px;
+  }
+
+  .extras article {
+    padding: 24px;
+  }
+
+  .heading h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 360px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    min-height: 200px;
+  }
+}
+
 /* WARM BEIGE LINKORA THEME */
 
 body {
