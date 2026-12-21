@@ -6,10 +6,9 @@
 <title>Linkora</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{font-family:Georgia,"Noto Serif",serif;background:#f7f9ff;color:#46425c;line-height:1.6}
 a{text-decoration:none;color:inherit}
-h1,h2,h3{color:#14132b;line-height:1.2}
+h1,h2{color:#14132b;line-height:1.2}
 header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 6%;background:#fff;box-shadow:0 2px 14px #25213d14}
 .logo{font-size:25px;font-weight:700;color:#6938ef}
 nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:15px}
@@ -23,12 +22,10 @@ section{padding:56px 6%}
 .hero small{display:block;margin-top:14px}
 h2{font-size:30px;text-align:center;margin-bottom:10px}
 .intro{text-align:center;max-width:32em;margin:0 auto 30px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{padding:26px;border-radius:20px;color:#fff;background:linear-gradient(135deg,#5b35d7,#8b66f5)}
-.card:nth-child(2){background:linear-gradient(135deg,#00758d,#0e9fb5)}
-.card:nth-child(3){background:linear-gradient(135deg,#b92f6c,#e0578a)}
-.card h3{color:#fff;font-size:22px;margin:8px 0}
-.card div{font-size:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{padding:22px;border-radius:18px;color:#fff;font-size:18px;font-weight:700;background:#5b35d7}
+.card:nth-child(3n+2){background:#00758d}
+.card:nth-child(3n){background:#b92f6c}
 .center{text-align:center;background:#fff}
 .center p{max-width:32em;margin:0 auto 24px}
 .alt{background:#eef0ff}
@@ -62,11 +59,21 @@ nav a{padding:12px 0;border-bottom:1px solid #eee}
 
 <section>
   <h2>Explore activities</h2>
-  <p class="intro">Pick what interests you and start at your own pace.</p>
+  <p class="intro">Availability, requirements and any fees are set by EarnPay. Some activities are locked.</p>
   <div class="grid">
-    <div class="card"><div>📚</div><h3>Learn skills</h3><p>Try something new and build on what you know.</p></div>
-    <div class="card"><div>🧩</div><h3>Activities</h3><p>See what is available on our partner platform.</p></div>
-    <div class="card"><div>💡</div><h3>Opportunities</h3><p>Read the terms of each one before joining.</p></div>
+    <a class="card" href="#">💬 Chat &amp; Earn</a>
+    <a class="card" href="#">🗣️ Teach Swahili 🔒</a>
+    <a class="card" href="#">🤖 AI Training 🔒</a>
+    <a class="card" href="#">📍 Map Reviews</a>
+    <a class="card" href="#">📱 App Testing</a>
+    <a class="card" href="#">🖥️ Website Testing</a>
+    <a class="card" href="#">🏨 Hotels Evaluation</a>
+    <a class="card" href="#">⭐ Apps Rating</a>
+    <a class="card" href="#">🚶 Walk &amp; Earn 🔒</a>
+    <a class="card" href="#">📋 Paid Surveys</a>
+    <a class="card" href="#">🛍️ Digital Products</a>
+    <a class="card" href="#">👑 Premium Products</a>
+    <a class="card" href="#">💰 Loans (terms apply)</a>
   </div>
 </section>
 
